@@ -1,0 +1,11 @@
+# Ambiente Virtual
+venv/
+.venv/
+
+# Arquivos temporários de áudio gerados pelo assistente
+*.mp3
+*.wav
+
+# Cache do Python
+__pycache__/
+*.pyc
